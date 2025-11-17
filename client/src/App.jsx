@@ -6,6 +6,9 @@ import About from "./pages/About";
 import Projects from "./pages/Projects";
 import Services from "./pages/Services";
 import Contact from "./pages/Contact";
+import Signin from "./pages/Signin";
+import Signup from "./pages/Signup";
+import Qualifications from "./pages/Qualifications";
 import "./App.css";
 
 export default function App() {
@@ -19,7 +22,10 @@ export default function App() {
         <Route path="/about" element={<About />} />
         <Route path="/projects" element={<Projects />} />
         <Route path="/services" element={<Services />} />
+        <Route path="/qualifications" element={<Qualifications />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/signin" element={<Signin />} />
+        <Route path="/signup" element={<Signup />} />
       </Routes>
     </div>
   );
